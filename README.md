@@ -1,9 +1,11 @@
 DiceCloud
 ========
 
-This is the repo for [DiceCloud](https://dicecloud.com).
+This is a fork of the repo for [DiceCloud](https://dicecloud.com).
 
 DiceCloud is a free, auditable, real-time character sheet for D&D 5e.
+
+In this fork I included tools to facilitate the importation of libraries from the online client to a localhosted client. To read more about these tools enter app-tools
 
 Philosophy
 ----------
