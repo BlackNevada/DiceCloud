@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "mongodb": "^7.10.0",
+    "svg-sprite-generator": "^0.0.7",
+    "xml-js": "^1.6.11"
+  }
+}

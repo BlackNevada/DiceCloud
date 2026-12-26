@@ -1,0 +1,44 @@
+{
+  "name": "app-libraries-transaction",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Exporta librerías de DiceCloud V2 (web) e impórtalas en una instancia local",
+  "scripts": {
+    "exportar": "node export/run-export.js",
+    "convertir": "node convertir-v2.js",
+    "importar": "node importar.js",
+    "importar:librerias": "node importar.js --librerias",
+    "importar:colecciones": "node importar.js --colecciones",
+    "importar:develop": "node importar.js --local",
+    "test": "node --test",
+    "diagnostico": "node diagnostico/mongo/general.js",
+    "diag:menu": "node diagnostico/index.js",
+    "diag:cond": "node diagnostico/mongo/condiciones.js",
+    "diag:ref": "node diagnostico/mongo/referencias.js",
+    "diag:pj": "node diagnostico/mongo/personaje.js",
+    "diag:arbol": "node diagnostico/archivos/arbol.js",
+    "diag:desc": "node diagnostico/esquema/descendientes.js",
+    "diag:explorar": "node diagnostico/explorar.js",
+    "diagnostico:condiciones": "node diagnostico/mongo/condiciones.js",
+    "diagnostico:referencias": "node diagnostico/mongo/referencias.js",
+    "diagnostico:personaje": "node diagnostico/mongo/personaje.js",
+    "diagnostico:arbol": "node diagnostico/archivos/arbol.js",
+    "auditar:ritmo": "node export/auditoria.js",
+    "explorar": "node diagnostico/explorar.js",
+    "borrar": "node mantenimiento/borrar-libreria.js",
+    "reparar:parentid": "node mantenimiento/reparar-parentid.js",
+    "exportar:local": "node mantenimiento/exportar-local.js",
+    "crear:ejemplo": "node ejemplos/crear-libreria.js",
+    "editar:ejemplo": "node ejemplos/editar-nodos.js",
+    "plantillas": "node plantillas.js",
+    "generar:otterfolk": "node otterfolk/generar.js",
+    "convertir:otterfolk:master": "node otterfolk/convertir-master.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "dependencies": {
+    "mongodb": "^6.0.0",
+    "playwright": "^1.48.0"
+  }
+}
